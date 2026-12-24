@@ -1,0 +1,9 @@
+# secrets
+.env*
+!.env.example
+
+# local tooling
+.claude/
+.DS_Store
+node_modules/
+/package-lock.json

@@ -1,0 +1,1 @@
+ALTER TABLE "chats" ADD COLUMN "drop_stale_thinking" integer DEFAULT 0 NOT NULL;
